@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Liquid Glass Minecraft plugin scaffolding tool for plugin.yml, config.yml, commands, permissions, and a Paper main class.">
+  <title>Minecraft Plugin Forge — archiveAntt</title><link rel="stylesheet" href="styles.css"><style>:root{--accent:#78f0a4;--accent-2:#d0ff72;--accent-3:#72d7ff}</style>
+</head>
+<body><span class="orb orb-a"></span><span class="orb orb-b"></span><main class="app-shell">
+<header class="topbar"><a class="brand" href="https://archiveant.org" target="_blank" rel="noreferrer"><span class="brand-mark">A/</span><span>archiveAntt<small>public tools</small></span></a><a class="glass-button" href="https://github.com/fugitivebreach/minecraft-plugin-forge" target="_blank" rel="noreferrer">Source</a></header>
+<section class="hero"><div><p class="eyebrow">Liquid Glass utility 05</p><h1>Plugin forge.</h1><p class="hero-copy">Scaffold the boring parts of a Paper or Spigot plugin: validated plugin metadata, command declarations, permission nodes, default configuration, and a clean Java entry class. Built for fast iteration on Minecraft server systems.</p></div><div class="hero-badge glass"><strong>yaml</strong><span>paper scaffold</span></div></section>
+<div class="grid">
+<section class="glass-card span-6"><div class="card-title"><div><h2>Plugin identity</h2><p>Core metadata written into plugin.yml.</p></div><span class="step-pill">meta</span></div><div class="field-grid">
+<div class="field"><label for="pluginName">Plugin name</label><input class="glass-input" id="pluginName" value="TDLSMP Core"></div>
+<div class="field"><label for="version">Version</label><input class="glass-input" id="version" value="1.0.0"></div>
+<div class="field full"><label for="packageName">Main package</label><input class="glass-input" id="packageName" value="gg.tdlsmp.core"></div>
+<div class="field"><label for="author">Author</label><input class="glass-input" id="author" value="archiveAntt"></div>
+<div class="field"><label for="apiVersion">API version</label><select class="glass-input" id="apiVersion"><option>1.21</option><option>1.20</option><option>1.19</option><option>1.18</option></select></div>
+<div class="field full"><label for="description">Description</label><input class="glass-input" id="description" value="Core gameplay and moderation systems for TDLSMP."></div>
+</div></section>
+<section class="glass-card span-6"><div class="card-title"><div><h2>Commands and permissions</h2><p>One entry per line, using pipe-separated fields.</p></div><span class="step-pill">schema</span></div>
+<div class="field"><label for="commandsInput">Commands — name|description|permission</label><textarea class="glass-input glass-textarea" id="commandsInput" rows="5">tdl|Open the TDLSMP control command|tdlsmp.command.tdl
+reload|Reload plugin configuration|tdlsmp.command.reload</textarea></div>
+<div class="field"><label for="permissionsInput">Permissions — node|description|default</label><textarea class="glass-input glass-textarea" id="permissionsInput" rows="5">tdlsmp.command.tdl|Use the main TDLSMP command|true
+tdlsmp.command.reload|Reload TDLSMP configuration|op</textarea></div>
+<div class="notice">Defaults can be true, false, op, or not op. Invalid or empty lines are ignored.</div></section>
+<section class="glass-card span-6"><div class="card-title"><div><h2>plugin.yml</h2><p>Ready for src/main/resources.</p></div><span class="step-pill">output</span></div><pre class="output" id="pluginYml"></pre><div class="button-row"><button class="glass-button primary" data-copy="pluginYml">Copy</button><button class="glass-button" data-download="pluginYml" data-filename="plugin.yml">Download</button></div></section>
+<section class="glass-card span-6"><div class="card-title"><div><h2>config.yml</h2><p>Sensible starter configuration with plugin metadata.</p></div><span class="step-pill">output</span></div><pre class="output" id="configYml"></pre><div class="button-row"><button class="glass-button primary" data-copy="configYml">Copy</button><button class="glass-button" data-download="configYml" data-filename="config.yml">Download</button></div></section>
+<section class="glass-card span-12"><div class="card-title"><div><h2>Java entry class</h2><p>A minimal Paper plugin class with config loading, command registration, and lifecycle logging.</p></div><span class="step-pill">java</span></div><pre class="output" id="javaClass"></pre><div class="button-row"><button class="glass-button primary" data-copy="javaClass">Copy Java class</button><button class="glass-button" data-download="javaClass" data-filename="PluginMain.java">Download Java</button></div></section>
+</div><footer class="footer"><span>Built by archiveAntt. Static browser-side generation; no server required.</span><span><a href="https://archiveant.org">portfolio</a> · <a href="https://github.com/fugitivebreach">github</a></span></footer></main><div class="toast glass" id="toast">Copied.</div><script src="app.js"></script></body></html>
